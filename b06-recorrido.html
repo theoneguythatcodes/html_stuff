@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recorrido CSS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #F9F9F9;
+            background-image: url(img/fondo-pagina.png);
+            background-repeat: no-repeat;
+            overflow-x: hidden;
+        }
+
+        .menu {
+            font-weight: bold;
+            width: 100%;
+            height: 20px;
+            color: #F9F9F9;
+            background-color: lightcoral;
+            border: 1px solid rgb(255, 0, 0);
+            border-left: 20px solid rgb(196, 0, 0);
+            padding: 5px;
+            margin-top: 10px;
+        }
+
+        .titular {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 36pt;
+            font-weight: 100;
+            font-style: italic;
+            color: lightcoral;
+        }
+
+        .redes:link,
+        .redes:visited {
+            color: coral;
+        }
+
+        .redes:hover {
+            color: green;
+        }
+
+        table.marcador {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table.marcador th,
+        table.marcador td {
+            border: 1px solid coral;
+            padding: 5px;
+        }
+
+        table.marcador th {
+            background-color: lightcoral;
+        }
+
+        #fichas {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        #ficha-rayados {
+            float: left;
+            width: 50%;
+            height: 180px;
+            background-color: cornflowerblue;
+            background-image: url(img/fondo-rayados.png);
+
+        }
+
+        #ficha-tigres {
+            width: 50%;
+            float: left;
+            height: 180px;
+            xbackground-color: lightcoral;
+            background-image: url(img/fondo-tigres.png);
+        }
+
+        .ficha-contenido {
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="menu">
+        NOTAS DE FUTBOL
+    </div>
+
+    <!-- Tipografía -->
+    <h1 class="titular">Clásico Regio</h1>
+    <hr>
+
+    <!-- Ligas-->
+    <a class="redes" href="#">Equipo Tigres</a> -
+    <a class="redes" href="#">Equipo Rayados</a>
+    <hr>
+
+    <!-- Tablas-->
+    <table class="marcador">
+        <tr>
+            <th>Equipo</th>
+            <th>Marcador</th>
+        </tr>
+        <tr>
+            <td>Rayados</td>
+            <td>2</td>
+
+        </tr>
+        <tr>
+            <td>Tigres</td>
+            <td>3</td>
+        </tr>
+    </table>
+
+    <!-- Fondos -->
+    <div id="fichas">
+        <div id="ficha-rayados">
+            <div class="ficha-contenido">
+                <h2>Rayados</h2>
+                <p>
+                    ¿Sabías que el Monterrey es el único equipo mexicano que ha llegado a la final del Mundial de Clubes
+                    de la FIFA? Lo hizo en la edición 2020, donde perdió 2-1 ante el Bayern Múnich de Alemania.
+                </p>
+            </div>
+        </div>
+        <div id="ficha-tigres">
+            <div class="ficha-contenido">
+                <h2>Tigres</h2>
+                <p>
+                    ¿Sabías que el Tigres tiene el récord de más partidos consecutivos sin perder en la Liga MX? Logró
+                    una racha de 29 juegos invicto entre el 2014 y el 2015.
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
